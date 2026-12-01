@@ -1,0 +1,13 @@
+# Fin Planning Pod Ep 17 — The 66 Lakh Bangalore Google Plan
+
+**Listen:** https://muse.ai/podcasts/media/650408721490907/b701f53b-0e19-4b97-acca-4e857fd47610/ep-ac8cb49d-bbaa-4700-aeb9-7d008e0f6ee0.mp3
+
+**Summary:** Satvik Bhatra, a software engineer at Google in Bangalore, earns a sixty six lakh rupee package made of forty lakh base salary, six lakh bonus, and twenty lakh in stock units. He spends just ninety one thousand two hundred and twenty five rupees a month, invests one lakh forty eight thousand one hundred rupees monthly with zero systematic investment plans, and has built a seventy lakh rupee portfolio led by forty four lakh of direct equities.
+
+## How I ACTUALLY Spend My 66 LPA Salary in Bangalore — PerspectiveByICM channel
+
+**Link:** https://www.youtube.com/watch?v=rhVVVJGF21w
+
+**Spreadsheet:** spreadsheets/V019_rhVVVJGF21w_How-I-ACTUALLY-Spend-My-66-LPA-Salary-in-Bangalore.xlsx
+
+Satvik Bhatra is a Google L4 software engineer in Bangalore, a Delhi Technological University graduate from twenty twenty three who previously worked at Morgan Stanley, living with flatmates with rent split across five people. His sixty six lakh package breaks down into forty lakh base salary, six lakh performance bonus, and twenty lakh in restricted stock units, with a stated take home of three lakh thirty one thousand two hundred rupees a month including vested stock and roughly twenty lakh rupees of tax overall. Responsible spending is fifty eight thousand seven hundred rupees a month, including a twenty thousand five hundred rupee rent share, a ten thousand rupee pre EMI, about five thousand rupees to family, and fifteen thousand rupees for YouTube editors. Bonus spending is thirty two thousand five hundred and twenty five rupees, led by fifteen thousand rupees of travel, taking total spending to ninety one thousand two hundred and twenty five rupees. He invests one lakh forty eight thousand one hundred rupees a month: one lakh into direct equities, ten thousand six hundred rupees into provident fund, and thirty seven thousand five hundred rupees into an emergency and opportunity fund, with zero SIPs. His seventy lakh portfolio holds forty four lakh in equities, twenty lakh in real estate, five lakh in provident fund, and one lakh in cash, and his biggest one off spend was a thirteen lakh rupee down payment on an under construction property worth about one point three crore rupees. The lessons: cost to company is not take home pay, skipping SIPs only works with real research, an emergency fund can double as opportunity capital, and employer perks are real savings only if the budget still works without them.
