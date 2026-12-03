@@ -22313,5 +22313,312 @@
       "Keep it simple and diversified within mutual funds: about 6-8 funds across different fund houses, and step up SIPs as income rises."
     ],
     "notes_on_missing_or_unclear": "No salary, take-home pay, monthly spending, age, or total net worth / portfolio amount in INR is stated in the transcript, so those fields are null. Portfolio is given only in percentages: about 95% in mutual funds (he also says almost 99% / no FD at another point), flexi-cap 30-35% (range, low end 30), mid/small-cap 25-30%, hybrid 20-25%; a small amount in guaranteed-return insurance is mentioned without a figure, and he previously held gold mutual funds/ETFs but redeemed them. FD balance recorded as 0 because he says he does not have a single penny in FD. Monthly SIP of Rs 70,000 is the amount he started investing monthly in 2008 when he got serious (about 50% of his income then); his first SIP in 2006 was Rs 2,000/month, and the host introduction says he now invests lakhs per month, but no current monthly amount is stated by him. Long-term IRR is stated as a 14-15% range (14% as of the previous evening; up to 18% when markets were doing well) - a percentage, not an INR amount. The Rs 50,000/month salary and Rs 4,000-5,000 starting SIP discussed in the video are a hypothetical example for a 25-year-old viewer, not his own finances. After a 2023 health scare (three blocked arteries, two stents, three days in ICU in Mumbai) he took more family time and holidayed in six or seven countries over eight months; no holiday cost is stated."
+  },
+  {
+    "pre_tax": {
+      "base_salary_annual": 1800000,
+      "freelance_income_annual": null,
+      "rental_income_annual": null,
+      "other_income_annual": null,
+      "total_income_annual": 1800000
+    },
+    "post_tax": {
+      "monthly_salary": 150000,
+      "monthly_tax": 12100,
+      "provident_fund_monthly": 5800,
+      "professional_tax_monthly": 200,
+      "take_home_monthly": 131900,
+      "take_home_annual": 1582800
+    },
+    "responsible_spending_monthly": {
+      "rent_maintenance": 12000,
+      "utilities": 2000,
+      "groceries": 6000,
+      "domestic_help": 0,
+      "mobile": 1500,
+      "health_insurance": 2000,
+      "life_insurance": 1750,
+      "child_care_education": 12500,
+      "transportation": 5000,
+      "emi_loans": 0,
+      "other_responsible": 10000,
+      "total_responsible": 52750
+    },
+    "bonus_spending_monthly": {
+      "food_delivery": 1000,
+      "dining_out": 0,
+      "entertainment": 1000,
+      "subscriptions": 200,
+      "gadgets": 0,
+      "grooming": 540,
+      "clothing": 2000,
+      "gym_fitness": 0,
+      "travel": 2000,
+      "miscellaneous": 15000,
+      "total_bonus": 21740
+    },
+    "total_monthly_spending": 74490,
+    "monthly_investments": {
+      "sips_mutual_funds": 5000,
+      "epf_ppf_nps": 5800,
+      "equities_direct": null,
+      "fd_rd": null,
+      "gold": null,
+      "ssy": null,
+      "other_investments": 48000,
+      "total_monthly_investment": 58800
+    },
+    "monthly_savings_or_surplus": null,
+    "passive_income_monthly": null,
+    "savings_spent_oneoff": {
+      "house_construction_parents": null,
+      "commercial_property": null,
+      "other_big_spends": 2350000,
+      "total_savings_spent": 2350000
+    },
+    "current_portfolio": {
+      "mutual_funds": 210000,
+      "equities": 10000,
+      "epf_ppf_nps_balance": 100000,
+      "fd_balance": 50000,
+      "real_estate": 12500000,
+      "cash_reserves": 20000,
+      "gold_balance": 1500000,
+      "other_assets": null,
+      "total_portfolio_or_networth": 14390000
+    },
+    "fire_or_retirement": {
+      "target_corpus": null,
+      "retirement_age": null,
+      "is_retired_or_fi": false
+    },
+    "side_hustle_or_business": {
+      "description": null,
+      "investment_made": null,
+      "revenue_or_income": null
+    },
+    "video_id": "aVEeCiYZH1g",
+    "title": "How I ACTUALLY Support A Family Of 6 On An 18LPA Salary in Hyderabad",
+    "video_url": "https://www.youtube.com/watch?v=aVEeCiYZH1g",
+    "source_playlist_or_channel": "PerspectiveByICM channel",
+    "person_name": "VS Naik",
+    "age": 37,
+    "city_location": "Hyderabad (Nagole; native place near Warangal)",
+    "profession": "Senior Business Development Manager at Farmonic Tech Solutions (sales / VPA sector)",
+    "family_context": "Family of 6 supported on his salary alone: himself, wife (not currently working), two sons (classes 9 and 7), and his parents",
+    "title_headline_number_inr": 1800000,
+    "strategy_summary": "Sole earner supporting six people on an Rs 18 lakh CTC in Hyderabad. After a credit-card debt trap (about Rs 8 lakh on cards, roughly Rs 30 lakh of total loans including car, plot and personal loans) he took a personal loan to close the cards, cut wants for a few months, and cleared all debt over about 3-4 years using a snowball approach, starting investing only in 2024. He now invests Rs 58,800/month (about 45% of take-home): Rs 48,000 into a 25-month chit fund, Rs 5,000 ELSS SIP and Rs 5,800 EPF, with occasional lump sums into mutual funds, equities and FDs.",
+    "key_lessons": [
+      "Clear credit-card and loan debt before investing: he closed roughly Rs 30 lakh of loans over 3-4 years by cutting wants and paying lump sums first.",
+      "It is not too late to start: he began investing at 37-38, in 2024, after becoming debt-free.",
+      "Keep housing cheap: a Rs 12,000/month 2BHK on Hyderabad's outskirts (Nagole) makes a single income work for six people.",
+      "Split spending into needs and wants and pause the wants when money is tight."
+    ],
+    "notes_on_missing_or_unclear": "Age stated as '37 38' - recorded at low end (37). Food delivery is stated as Rs 1,000 and then Rs 2,000 in the transcript; Rs 1,000 is recorded because it reconciles with his stated total bonus spending of Rs 21,740 (Rs 52,750 responsible + Rs 21,740 bonus = his stated Rs 74,490 total monthly spending). The Rs 10,000/month sent to his parents is recorded under other responsible spending, which also reconciles to his stated Rs 52,750 responsible total. Real estate: transcript garbles the figure as '1,25,000', but his components (6 ancestral acres at about Rs 18 lakh/acre = Rs 1.08 crore, plus the Rs 17 lakh plot = Rs 1.25 crore) and his stated total portfolio of Rs 1,43,90,000 both confirm Rs 1,25,00,000. Chit fund Rs 48,000/month is recorded under other investments (25-month chit, about 10 months paid, ~15% interest expected at closure as stated by him). Equities and FD monthly amounts are null because he invests only occasional lump sums (he mentions lump sums of roughly Rs 20,000-50,000); his current equity holding is about Rs 10,000 and FD balance Rs 50,000. Health cover: private family plan of Rs 7.5 lakh plus employer cover of Rs 3 lakh + Rs 30 lakh as stated; life cover Rs 1 crore for him and Rs 50 lakh for his wife. No FIRE target, retirement age, passive income or monthly surplus is stated, so those are null. Historical salaries (Rs 7,200 in 2012 rising through Rs 10,000, Rs 18,000, Rs 28,000, Rs 45,000, Rs 65,000 and about Rs 1 lakh at Teji) are career history, not current income."
+  },
+  {
+    "pre_tax": {
+      "base_salary_annual": null,
+      "freelance_income_annual": null,
+      "rental_income_annual": null,
+      "other_income_annual": null,
+      "total_income_annual": null
+    },
+    "post_tax": {
+      "monthly_salary": null,
+      "monthly_tax": null,
+      "provident_fund_monthly": null,
+      "professional_tax_monthly": null,
+      "take_home_monthly": null,
+      "take_home_annual": null
+    },
+    "responsible_spending_monthly": {
+      "rent_maintenance": null,
+      "utilities": null,
+      "groceries": null,
+      "domestic_help": null,
+      "mobile": null,
+      "health_insurance": null,
+      "life_insurance": null,
+      "child_care_education": null,
+      "transportation": null,
+      "emi_loans": null,
+      "other_responsible": null,
+      "total_responsible": null
+    },
+    "bonus_spending_monthly": {
+      "food_delivery": null,
+      "dining_out": null,
+      "entertainment": null,
+      "subscriptions": null,
+      "gadgets": null,
+      "grooming": null,
+      "clothing": null,
+      "gym_fitness": null,
+      "travel": null,
+      "miscellaneous": null,
+      "total_bonus": null
+    },
+    "total_monthly_spending": null,
+    "monthly_investments": {
+      "sips_mutual_funds": null,
+      "epf_ppf_nps": null,
+      "equities_direct": null,
+      "fd_rd": null,
+      "gold": null,
+      "ssy": null,
+      "other_investments": null,
+      "total_monthly_investment": null
+    },
+    "monthly_savings_or_surplus": null,
+    "passive_income_monthly": null,
+    "savings_spent_oneoff": {
+      "house_construction_parents": null,
+      "commercial_property": null,
+      "other_big_spends": null,
+      "total_savings_spent": null
+    },
+    "current_portfolio": {
+      "mutual_funds": null,
+      "equities": null,
+      "epf_ppf_nps_balance": null,
+      "fd_balance": null,
+      "real_estate": null,
+      "cash_reserves": null,
+      "gold_balance": null,
+      "other_assets": null,
+      "total_portfolio_or_networth": null
+    },
+    "fire_or_retirement": {
+      "target_corpus": null,
+      "retirement_age": null,
+      "is_retired_or_fi": null
+    },
+    "side_hustle_or_business": {
+      "description": null,
+      "investment_made": null,
+      "revenue_or_income": null
+    },
+    "video_id": "DOfDyUHDfk8",
+    "title": "We started over in the Netherlands after having 14 years of corporate life in India.",
+    "video_url": "https://www.youtube.com/watch?v=DOfDyUHDfk8",
+    "source_playlist_or_channel": "NRI Wealth Stories",
+    "person_name": "Gurtej Beer",
+    "age": null,
+    "city_location": "Leiden, Netherlands (moved from India, Hyderabad career start)",
+    "profession": "Finance professional at Johnson & Johnson, Netherlands; previously consulting / EY in India",
+    "family_context": "Married, with a three-year-old son; family moved together to the Netherlands at the end of 2025",
+    "title_headline_number_inr": null,
+    "strategy_summary": "After 14 years of corporate life in India (recruited out of college in Hyderabad in 2012, mostly finance/consulting including EY), he moved with his wife and three-year-old son to Leiden, Netherlands at the end of 2025 to work for Johnson & Johnson. His India portfolio before the move was roughly 40-45% direct equity, 25-30% mutual funds, about 10% fixed income (corporate bonds and bank deposits) and the remainder NPS, which he wants to raise by another 5-10%; he plans to add international exposure (Europe, US, emerging Asia) over time. The video's main financial content is the NRI transition itself: converting Indian bank accounts to NRI status, and starting that paperwork as soon as an overseas offer/contract arrives.",
+    "key_lessons": [
+      "Start the NRI bank-account and investment conversion early: banks need documents (lease, foreign payslips) that only exist after you move, so plan for a virtual, cross-border process.",
+      "Discipline beats timing: he says his portfolio roughly doubled or tripled between 2014 and 2026 and wishes he had invested with a disciplined monthly mindset from 2014.",
+      "Housing dominates costs in the Netherlands: rent typically takes about 30-35% of income there, per his account.",
+      "Keep investing simple and trust-based at first if needed, but build a deliberate monthly habit (his turned disciplined from 2016)."
+    ],
+    "notes_on_missing_or_unclear": "No salary, income, spending, savings, or portfolio amount in INR (or euros) is stated anywhere in the transcript, so every amount field is null - the video is a relocation story, not a numbers breakdown. Portfolio is given only as percentages of his pre-move India portfolio: about 40-45% direct equity (recorded at low end 40 in notes only), 25-30% mutual funds, about 10% fixed income / corporate bonds / bank deposits, and the remainder NPS, which he intends to increase by 5-10%. The 30-35% housing figure is his general statement about rent in the Netherlands, not his own rent. Name is as captioned in the auto-transcript ('Gurtej Beer'); spelling not independently verified. Foreign-currency figures: none stated."
+  },
+  {
+    "pre_tax": {
+      "base_salary_annual": null,
+      "freelance_income_annual": null,
+      "rental_income_annual": null,
+      "other_income_annual": null,
+      "total_income_annual": null
+    },
+    "post_tax": {
+      "monthly_salary": null,
+      "monthly_tax": null,
+      "provident_fund_monthly": null,
+      "professional_tax_monthly": null,
+      "take_home_monthly": null,
+      "take_home_annual": null
+    },
+    "responsible_spending_monthly": {
+      "rent_maintenance": null,
+      "utilities": null,
+      "groceries": null,
+      "domestic_help": null,
+      "mobile": null,
+      "health_insurance": null,
+      "life_insurance": null,
+      "child_care_education": null,
+      "transportation": null,
+      "emi_loans": null,
+      "other_responsible": null,
+      "total_responsible": null
+    },
+    "bonus_spending_monthly": {
+      "food_delivery": null,
+      "dining_out": null,
+      "entertainment": null,
+      "subscriptions": null,
+      "gadgets": null,
+      "grooming": null,
+      "clothing": null,
+      "gym_fitness": null,
+      "travel": null,
+      "miscellaneous": null,
+      "total_bonus": null
+    },
+    "total_monthly_spending": 150000,
+    "monthly_investments": {
+      "sips_mutual_funds": null,
+      "epf_ppf_nps": null,
+      "equities_direct": null,
+      "fd_rd": null,
+      "gold": null,
+      "ssy": null,
+      "other_investments": null,
+      "total_monthly_investment": null
+    },
+    "monthly_savings_or_surplus": null,
+    "passive_income_monthly": null,
+    "savings_spent_oneoff": {
+      "house_construction_parents": null,
+      "commercial_property": null,
+      "other_big_spends": null,
+      "total_savings_spent": null
+    },
+    "current_portfolio": {
+      "mutual_funds": null,
+      "equities": null,
+      "epf_ppf_nps_balance": null,
+      "fd_balance": null,
+      "real_estate": 20000000,
+      "cash_reserves": null,
+      "gold_balance": null,
+      "other_assets": null,
+      "total_portfolio_or_networth": 60000000
+    },
+    "fire_or_retirement": {
+      "target_corpus": 45000000,
+      "retirement_age": 43,
+      "is_retired_or_fi": "Financially independent at 43; explicitly not retired early - he continues to work on what he enjoys, not for money"
+    },
+    "side_hustle_or_business": {
+      "description": null,
+      "investment_made": null,
+      "revenue_or_income": null
+    },
+    "video_id": "OEA96wErE5E",
+    "title": "How I Escaped the 9-to-5 and Achieved Financial Freedom at 43",
+    "video_url": "https://www.youtube.com/watch?v=OEA96wErE5E",
+    "source_playlist_or_channel": "Net Worth Show with INDmoney",
+    "person_name": null,
+    "age": 44,
+    "city_location": "Ahmedabad",
+    "profession": "Sales professional - career at HCL, Wipro (hardware sales), Oracle and Microsoft over about 20 years",
+    "family_context": null,
+    "title_headline_number_inr": null,
+    "strategy_summary": "A 20-year sales career (starting April 2005 at HCL on Rs 5,000/month, then Wipro, Oracle and Microsoft) funded a purely salary-built corpus: first crore at about age 38, and about Rs 6 crore of wealth/assets by age 43, when he realised he was financially free. His investing began in earnest in 2017 with a Rs 25 lakh lump sum into a large-cap PMS, switching after COVID (Rs 25 lakh fell to Rs 20 lakh, then recovered to about Rs 45 lakh) into small/mid-cap PMS, plus Microsoft ESPP shares and mutual funds from about 2018-2020, and later unlisted NSE shares. His FIRE number was back-calculated as 25x annual expenses (Rs 18 lakh/year, i.e. Rs 1.5 lakh/month in Ahmedabad, giving Rs 4.5-5 crore), and he sold a larger house to eliminate its EMI because, in his view, FIRE is impossible with a liability.",
+    "key_lessons": [
+      "FIRE requires zero liabilities: he sold his bigger house and paid off the home loan during COVID before counting himself financially free.",
+      "Back-calculate the FIRE number as 25x annual expenses; his was Rs 4.5-5 crore on Rs 18 lakh/year of expenses.",
+      "Invest before you spend: the SIP/investment should leave before EMIs and discretionary spending, not from what is left over.",
+      "Stay invested through falls: his PMS fell from Rs 25 lakh to Rs 20 lakh in COVID and he switched strategy instead of exiting to FDs, recovering to about Rs 45 lakh.",
+      "Glide down equity with age: he cites the 100-minus-age rule (about 56% equity at 44) as the eventual target allocation, versus 90%+ equity today."
+    ],
+    "notes_on_missing_or_unclear": "Transcript is the video's Hindi auto-captions (Devanagari), so figures are as spoken in Hindi. The guest is never named in the transcript, so person_name is null. No current salary, take-home pay, itemised monthly spending, SIP amount, or savings amount is stated, so those fields are null; only his total monthly expense of Rs 1.5 lakh (Rs 18 lakh/year) is stated. Portfolio split is given only in percentages (90%+ in equity, about 10% in safe instruments such as bonds and PPF; gold explicitly not counted), so mutual fund / equity / PPF INR balances are null; only the stated totals are recorded: about Rs 6 crore total wealth/assets at age 43 and about Rs 2 crore in real estate (commercial + residential combined). FIRE target is a stated range of Rs 4.5-5 crore, recorded at the low end (Rs 4,50,00,000) per schema. Historical figures noted but not treated as current portfolio: Rs 25 lakh initial PMS corpus in 2017 (fell to Rs 20 lakh in COVID, later about Rs 45 lakh), Rs 5,000/month starting salary in 2005, father's stocks (Reliance, Vedanta, Tata Steel) that he observed reaching about Rs 40 lakh, and a goal of reaching 1 million US dollars by 2030 (foreign-currency goal, notes only, no INR conversion stated by him). Age: financially free at 43 and states his age as about 44 in the allocation discussion, so age is recorded as 44 and retirement_age 43 marks the age he achieved financial independence, not an actual retirement."
   }
 ]

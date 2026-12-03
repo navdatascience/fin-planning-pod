@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-26",
-  "total_listed": 219,
-  "extracted": 215,
+  "generated": "2026-12-03",
+  "total_listed": 222,
+  "extracted": 218,
   "videos": [
     {
       "no": 1,
@@ -2192,6 +2192,36 @@
       "status": "extracted",
       "transcript_file": "transcripts/Sl2tsNqCGTU.txt",
       "spreadsheet": "spreadsheets/V219_Sl2tsNqCGTU_Can-a-Small-SIP-Make-You-a-Crorepati.xlsx"
+    },
+    {
+      "no": 220,
+      "video_id": "aVEeCiYZH1g",
+      "title": "How I ACTUALLY Support A Family Of 6 On An 18LPA Salary in Hyderabad",
+      "url": "https://www.youtube.com/watch?v=aVEeCiYZH1g",
+      "source": "PerspectiveByICM channel",
+      "status": "extracted",
+      "transcript_file": "transcripts/aVEeCiYZH1g.txt",
+      "spreadsheet": "spreadsheets/V220_aVEeCiYZH1g_How-I-ACTUALLY-Support-A-Family-Of-6-On-An-18LPA-Salary-in-Hyderabad.xlsx"
+    },
+    {
+      "no": 221,
+      "video_id": "DOfDyUHDfk8",
+      "title": "We started over in the Netherlands after having 14 years of corporate life in India.",
+      "url": "https://www.youtube.com/watch?v=DOfDyUHDfk8",
+      "source": "NRI Wealth Stories",
+      "status": "extracted",
+      "transcript_file": "transcripts/DOfDyUHDfk8.txt",
+      "spreadsheet": "spreadsheets/V221_DOfDyUHDfk8_We-started-over-in-the-Netherlands-after-having-14-years-of-corporate-.xlsx"
+    },
+    {
+      "no": 222,
+      "video_id": "OEA96wErE5E",
+      "title": "How I Escaped the 9-to-5 and Achieved Financial Freedom at 43",
+      "url": "https://www.youtube.com/watch?v=OEA96wErE5E",
+      "source": "Net Worth Show with INDmoney",
+      "status": "extracted",
+      "transcript_file": "transcripts/OEA96wErE5E.txt",
+      "spreadsheet": "spreadsheets/V222_OEA96wErE5E_How-I-Escaped-the-9-to-5-and-Achieved-Financial-Freedom-at-43.xlsx"
     }
   ]
 }
