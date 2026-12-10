@@ -22620,5 +22620,310 @@
       "Glide down equity with age: he cites the 100-minus-age rule (about 56% equity at 44) as the eventual target allocation, versus 90%+ equity today."
     ],
     "notes_on_missing_or_unclear": "Transcript is the video's Hindi auto-captions (Devanagari), so figures are as spoken in Hindi. The guest is never named in the transcript, so person_name is null. No current salary, take-home pay, itemised monthly spending, SIP amount, or savings amount is stated, so those fields are null; only his total monthly expense of Rs 1.5 lakh (Rs 18 lakh/year) is stated. Portfolio split is given only in percentages (90%+ in equity, about 10% in safe instruments such as bonds and PPF; gold explicitly not counted), so mutual fund / equity / PPF INR balances are null; only the stated totals are recorded: about Rs 6 crore total wealth/assets at age 43 and about Rs 2 crore in real estate (commercial + residential combined). FIRE target is a stated range of Rs 4.5-5 crore, recorded at the low end (Rs 4,50,00,000) per schema. Historical figures noted but not treated as current portfolio: Rs 25 lakh initial PMS corpus in 2017 (fell to Rs 20 lakh in COVID, later about Rs 45 lakh), Rs 5,000/month starting salary in 2005, father's stocks (Reliance, Vedanta, Tata Steel) that he observed reaching about Rs 40 lakh, and a goal of reaching 1 million US dollars by 2030 (foreign-currency goal, notes only, no INR conversion stated by him). Age: financially free at 43 and states his age as about 44 in the allocation discussion, so age is recorded as 44 and retirement_age 43 marks the age he achieved financial independence, not an actual retirement."
+  },
+  {
+    "age": null,
+    "bonus_spending_monthly": {
+      "clothing": 10000,
+      "dining_out": 10000,
+      "entertainment": 0,
+      "food_delivery": 5000,
+      "gadgets": 20833,
+      "grooming": 0,
+      "gym_fitness": 5000,
+      "miscellaneous": 10000,
+      "subscriptions": 10000,
+      "total_bonus": 75833,
+      "travel": 5000
+    },
+    "city_location": "Mumbai",
+    "current_portfolio": {
+      "cash_reserves": null,
+      "epf_ppf_nps_balance": 35000,
+      "equities": 0,
+      "fd_balance": 500000,
+      "gold_balance": 700000,
+      "mutual_funds": 75000,
+      "other_assets": null,
+      "real_estate": 5000000,
+      "total_portfolio_or_networth": 6310000
+    },
+    "family_context": "Lives in a shared 2 BHK in Malad, Mumbai with a roommate; sends 50000 per month to his parents; father runs a wholesale kitchenware appliances business in Rajkot",
+    "fire_or_retirement": {
+      "is_retired_or_fi": null,
+      "retirement_age": null,
+      "target_corpus": null
+    },
+    "key_lessons": [
+      "Do not invest in products you do not understand: he avoids equities and crypto and prefers gold and a liquid sweep-in FD.",
+      "YouTube acts as a trust and client-acquisition multiplier for his agency, consultation and brand sponsorship income.",
+      "High-effort sponsored videos make monthly income lumpy, so budgeting is based on a 5 lakh rupees monthly average rather than peak months."
+    ],
+    "monthly_investments": {
+      "epf_ppf_nps": null,
+      "equities_direct": null,
+      "fd_rd": null,
+      "gold": null,
+      "other_investments": null,
+      "sips_mutual_funds": null,
+      "ssy": null,
+      "total_monthly_investment": null
+    },
+    "monthly_savings_or_surplus": null,
+    "notes_on_missing_or_unclear": "Age not stated. No split of the 60 lakh annual income by source (YouTube, agency, consultation, sponsorships). Monthly income range 300000-800000, average 500000 used; he has also reached 1000000 in some months. Health insurance 14000 per year, stated as 1167 per month; life insurance 0 and no EMIs. Domestic help total 11000 shared equally, his share 5500. Rent total for the 2 BHK is 55000, his share 30000. Dining out: he stated 2500-3000 per outing once or twice a week; the 10000 monthly figure reconciles exactly to his stated total bonus spending of 75833. Gadgets 250000 per year (MacBook Pro 150000, iPhone 17 80000, AirPods 25000), stated as 20833 per month. Travel 5000 per month is for cabs/autos, recorded under bonus travel; he stated no regular commute/transportation cost as he works from home. Total monthly spending stated as around 178000; he also noted Paytm showed about 173000 last month. No monthly SIP/investment amount stated: the 75000 mutual fund holding was described as a lump investment, and total lump-sum investments were stated as 1275000 (mutual funds 75000 + sweep-in FD 500000 at 6.6% for 18 months + gold 700000). EPF balance unclear: earlier said 30000-50000 stuck due to a technical glitch, portfolio summary said 35000, which is used here. Savings spent total 5250000 comprises 5000000 for the Rajkot flat (his half, to be paid to the builder on completion in 2-3 months; father paid the other half) plus 250000 Apple gadgets. Crypto: invested 10000, fell to 2000, not included in the portfolio summary. Emergency fund is his savings account, amount not stated. Cash reserves not separately stated beyond the flat allocation held in his bank account.",
+    "passive_income_monthly": null,
+    "person_name": "Dhaval Kataria",
+    "post_tax": {
+      "monthly_salary": 500000,
+      "monthly_tax": 141000,
+      "professional_tax_monthly": 200,
+      "provident_fund_monthly": null,
+      "take_home_annual": 4305600,
+      "take_home_monthly": 358800
+    },
+    "pre_tax": {
+      "base_salary_annual": null,
+      "freelance_income_annual": null,
+      "other_income_annual": null,
+      "rental_income_annual": null,
+      "total_income_annual": 6000000
+    },
+    "profession": "Content creator / YouTuber and agency owner",
+    "responsible_spending_monthly": {
+      "child_care_education": null,
+      "domestic_help": 5500,
+      "emi_loans": 0,
+      "groceries": 10000,
+      "health_insurance": 1167,
+      "life_insurance": 0,
+      "mobile": 500,
+      "other_responsible": 50000,
+      "rent_maintenance": 30000,
+      "total_responsible": 102167,
+      "transportation": null,
+      "utilities": 5000
+    },
+    "savings_spent_oneoff": {
+      "commercial_property": null,
+      "house_construction_parents": null,
+      "other_big_spends": 5250000,
+      "total_savings_spent": 5250000
+    },
+    "side_hustle_or_business": {
+      "description": "Runs an agency alongside YouTube; income avenues are consultation calls, agency content creation for brands and businesses, and brand sponsorships on his videos; sells no courses or affiliates",
+      "investment_made": null,
+      "revenue_or_income": null
+    },
+    "source_playlist_or_channel": "PerspectiveByICM channel",
+    "strategy_summary": "Dhaval earns an average of about 5 lakh rupees a month from YouTube, consultation and his agency, with income varying between 3 and 8 lakh rupees because he posts only about two high-effort sponsored videos a month. He keeps responsible spending controlled, sends 50000 a month to his parents, and holds most wealth in a 50 lakh rupees allocation for an under-construction flat in Rajkot plus gold and a sweep-in FD, avoiding equities and crypto he says he does not understand. His short-term goal is consistent income of 10 lakh rupees a month (1.2 crore a year), ideally 10 to 15 lakh rupees.",
+    "title": "How I ACTUALLY Make And Spend 60LPA As A YouTuber in Mumbai",
+    "title_headline_number_inr": 6000000,
+    "total_monthly_spending": 178000,
+    "video_id": "izav9Sr2ZYU",
+    "video_url": "https://www.youtube.com/watch?v=izav9Sr2ZYU"
+  },
+  {
+    "age": null,
+    "bonus_spending_monthly": {
+      "clothing": null,
+      "dining_out": null,
+      "entertainment": null,
+      "food_delivery": null,
+      "gadgets": null,
+      "grooming": null,
+      "gym_fitness": null,
+      "miscellaneous": null,
+      "subscriptions": null,
+      "total_bonus": null,
+      "travel": null
+    },
+    "city_location": "Lucknow",
+    "current_portfolio": {
+      "cash_reserves": null,
+      "epf_ppf_nps_balance": null,
+      "equities": null,
+      "fd_balance": null,
+      "gold_balance": null,
+      "mutual_funds": null,
+      "other_assets": null,
+      "real_estate": null,
+      "total_portfolio_or_networth": null
+    },
+    "family_context": "Married couple with twin daughters (in nursery); Ankit spent about 12-13 years in the US, Saumya about 4.5-5 years; returned to India in October 2023, lived in Bangalore about 8 months, then moved to Lucknow",
+    "fire_or_retirement": {
+      "is_retired_or_fi": false,
+      "retirement_age": null,
+      "target_corpus": null
+    },
+    "key_lessons": [
+      "Renting can beat buying in India: their rented Lucknow bungalow is priced at Rs 2-2.5 crore while rent is under about 1% of that price, and renting preserves flexibility to move cities.",
+      "They invest in land in places they know through trusted contacts (Alibaug and Lucknow), not in houses, and exited direct stocks after losses, favouring ETFs and a savings account.",
+      "Family help and freedom from visa restrictions were worth more than US life: friends said they would need Rs 10-15 crore in the bank, a target they rejected as requiring both parents in demanding jobs.",
+      "Budget for city differences: a comfortable life in Lucknow was put at Rs 1-1.5 lakh/month for a family with two kids, versus about Rs 3 lakh or more in Bangalore."
+    ],
+    "monthly_investments": {
+      "epf_ppf_nps": null,
+      "equities_direct": null,
+      "fd_rd": null,
+      "gold": null,
+      "other_investments": null,
+      "sips_mutual_funds": null,
+      "ssy": null,
+      "total_monthly_investment": null
+    },
+    "monthly_savings_or_surplus": null,
+    "notes_on_missing_or_unclear": "No income, salary, tax, monthly investment, savings amount, or portfolio/net-worth value in INR is stated. Portfolio split stated only as percentages: about 70% in Indian real estate (land in Alibaug and Lucknow, amounts not stated) and about 30% in US 401(k) and savings account. Total monthly spending uses low end Rs 100000 of the stated Rs 1-1.5 lakh Lucknow range (also stated as Rs 1-1.3 lakh); Bangalore equivalent stated as about Rs 3 lakh or more. Rent uses low end Rs 15000 of stated Lucknow rents ranging Rs 15000-40000 for 3-bedroom homes. Groceries use low end Rs 30000 of stated Rs 30000-40000/month. Other responsible spending is a Rs 10000-20000/month allocation for family emergency expenses (low end used). Domestic help stated as Rs 10000 (cook plus cleaner). School fees, utilities, insurance, transport and other line items mentioned qualitatively with no amounts. Rented bungalow price Rs 2-2.5 crore (range, low end Rs 20000000) is the landlord's property, not their asset, so it is not in their portfolio; land prices quoted: Bangalore society Rs 14000-16000/sq ft, Lucknow Rs 5000-7000/sq ft. US costs in notes only (foreign currency): US nanny about $600-800/week ($15-20/hour) and US 2-bedroom rent about $2400-2600/month. Rs 10-15 crore was a figure friends/family said they would need in the bank, not a stated personal target corpus, so fire target is null.",
+    "passive_income_monthly": null,
+    "person_name": "Saumya and Ankit Pandey",
+    "post_tax": {
+      "monthly_salary": null,
+      "monthly_tax": null,
+      "professional_tax_monthly": null,
+      "provident_fund_monthly": null,
+      "take_home_annual": null,
+      "take_home_monthly": null
+    },
+    "pre_tax": {
+      "base_salary_annual": null,
+      "freelance_income_annual": null,
+      "other_income_annual": null,
+      "rental_income_annual": null,
+      "total_income_annual": null
+    },
+    "profession": "Ankit: consultant at Deloitte (India, clients in Singapore/Thailand); Saumya: content creator and entrepreneur, about to join a corporate job as an AI principal",
+    "responsible_spending_monthly": {
+      "child_care_education": null,
+      "domestic_help": 10000,
+      "emi_loans": null,
+      "groceries": 30000,
+      "health_insurance": null,
+      "life_insurance": null,
+      "mobile": null,
+      "other_responsible": 10000,
+      "rent_maintenance": 15000,
+      "total_responsible": null,
+      "transportation": null,
+      "utilities": null
+    },
+    "savings_spent_oneoff": {
+      "commercial_property": null,
+      "house_construction_parents": null,
+      "other_big_spends": null,
+      "total_savings_spent": null
+    },
+    "side_hustle_or_business": {
+      "description": "Saumya is a content creator and entrepreneur in addition to her upcoming corporate AI principal role; Ankit notes the freedom in India to quit and try entrepreneurship, but no business income is stated",
+      "investment_made": null,
+      "revenue_or_income": null
+    },
+    "source_playlist_or_channel": "NRI Wealth Stories",
+    "strategy_summary": "After becoming parents to twins in the US and feeling overwhelmed without family help, the couple returned to India for family support, lower costs, and freedom from H1B visa restrictions. They rent rather than buy a home, arguing rent in Lucknow is under about 1% of the property price, and invest in land (Alibaug and Lucknow) rather than houses. About 70% of their money is in Indian real estate and about 30% remains in the US in a 401(k) and savings account, after moving away from direct stocks toward ETFs and savings.",
+    "title": "They Gave Up on US H1B Life for Freedom in India",
+    "title_headline_number_inr": null,
+    "total_monthly_spending": 100000,
+    "video_id": "BFOcnNf8SOc",
+    "video_url": "https://www.youtube.com/watch?v=BFOcnNf8SOc"
+  },
+  {
+    "age": null,
+    "bonus_spending_monthly": {
+      "clothing": null,
+      "dining_out": null,
+      "entertainment": null,
+      "food_delivery": null,
+      "gadgets": null,
+      "grooming": null,
+      "gym_fitness": null,
+      "miscellaneous": null,
+      "subscriptions": null,
+      "total_bonus": null,
+      "travel": null
+    },
+    "city_location": "Ranchi (hometown where he grew up; current city not stated)",
+    "current_portfolio": {
+      "cash_reserves": null,
+      "epf_ppf_nps_balance": null,
+      "equities": null,
+      "fd_balance": null,
+      "gold_balance": null,
+      "mutual_funds": null,
+      "other_assets": null,
+      "real_estate": null,
+      "total_portfolio_or_networth": null
+    },
+    "family_context": "Grew up in Ranchi in a salaried family; father was an engineer at Heavy Engineering Corporation. Married; started married life with a negative net worth and took a credit-card loan to fund his honeymoon. Children are mentioned only in the context of deducting children's education costs in his FIRE calculation.",
+    "fire_or_retirement": {
+      "is_retired_or_fi": true,
+      "retirement_age": null,
+      "target_corpus": null
+    },
+    "key_lessons": [
+      "Diligence beats intelligence: keep investing a fixed amount every month through falls and never pause SIPs for lifestyle spending; invest at least 10-15% of income and aspire to 50%",
+      "Before investing, buy a term life policy, then health insurance, then build a 3-12 month emergency corpus",
+      "You are not smarter than the market: do not trade or churn; his biggest mistake was frequent in-and-out trading and lifestyle inflation ahead of investments",
+      "FIRE check: (net worth minus the house you live in, minus children's education costs, minus illiquid direct-equity/startup investments) should be about 33-34x your first-year retirement expenses, and do not retire with liabilities outstanding"
+    ],
+    "monthly_investments": {
+      "epf_ppf_nps": null,
+      "equities_direct": null,
+      "fd_rd": null,
+      "gold": null,
+      "other_investments": null,
+      "sips_mutual_funds": null,
+      "ssy": null,
+      "total_monthly_investment": null
+    },
+    "monthly_savings_or_surplus": null,
+    "notes_on_missing_or_unclear": "No salary, take-home, spending, monthly investment amounts, or current portfolio/net-worth INR amounts are stated - he explicitly declines to give a current net worth, calling it irrelevant versus liquidity/FIRE. Title '33x' is a multiple of annual expenses, not an INR amount, so title_headline_number_inr is null. Historical/stated figures not fitting INR portfolio fields: net worth at marriage was minus Rs 1,40,000 (-140000); first investment was Rs 500-1,000 (range, low end Rs 500). Asset allocation is percentages only: debt 55-60% (range, low end 55%), equity about 40%, arbitrage 5-10%; direct equities not more than about 5% of portfolio (transcript wording on direct vs indirect equity is garbled). FIRE target is a formula only - adjusted net worth of 32-34x (also stated as 33-34x) first-year retirement expenses - so target_corpus is null. A LIC unit-linked policy held 25 years returned about 6% IRR; he started international investing only 4-5 months ago and cites a 15% return on that portfolio (percentage only, no amount). SIP percentages (10-15% minimum, 50% aspirational) are advice to viewers, not his personal monthly investments. Age and retirement age are not stated; he says he has been investing nearly 30 years and retired just over a year ago. Person's name and employer names are recorded as transcribed ('Indil Chakravarti', 'ICA securities'), spelling not independently verified.",
+    "passive_income_monthly": null,
+    "person_name": "Indil Chakravarti",
+    "post_tax": {
+      "monthly_salary": null,
+      "monthly_tax": null,
+      "professional_tax_monthly": null,
+      "provident_fund_monthly": null,
+      "take_home_annual": null,
+      "take_home_monthly": null
+    },
+    "pre_tax": {
+      "base_salary_annual": null,
+      "freelance_income_annual": null,
+      "other_income_annual": null,
+      "rental_income_annual": null,
+      "total_income_annual": null
+    },
+    "profession": "Financial markets professional; transcript says he joined 'ICA securities' (ICICI Securities as transcribed) and earlier came from an international bank",
+    "responsible_spending_monthly": {
+      "child_care_education": null,
+      "domestic_help": null,
+      "emi_loans": null,
+      "groceries": null,
+      "health_insurance": null,
+      "life_insurance": null,
+      "mobile": null,
+      "other_responsible": null,
+      "rent_maintenance": null,
+      "total_responsible": null,
+      "transportation": null,
+      "utilities": null
+    },
+    "savings_spent_oneoff": {
+      "commercial_property": null,
+      "house_construction_parents": null,
+      "other_big_spends": null,
+      "total_savings_spent": null
+    },
+    "side_hustle_or_business": {
+      "description": "No side business or business income stated; post-retirement he spends time on wildlife photography and conservation, reading research reports (6-9am daily) and a small direct-equity holding kept for market engagement/self-actualisation rather than income, and travels about 10 days a month",
+      "investment_made": null,
+      "revenue_or_income": null
+    },
+    "source_playlist_or_channel": "Net Worth Show with INDmoney",
+    "strategy_summary": "He started married life with a net worth of minus Rs 1,40,000 and built wealth primarily from salary over nearly 30 years of investing, arguing equity keeps you rich rather than makes you rich. His method is diligent, uninterrupted SIP-style investing in mutual funds (preferably flexi-cap, 4-8 funds), never trying to time or churn the market, and reviewing only monthly to quarterly. Now retired (last office day 10 September 2025), his allocation is debt-heavy at roughly 55-60% debt, about 40% equity and 5-10% arbitrage/liquidity, with direct equities capped at about 5% of the portfolio.",
+    "title": "The 33x Strategy Behind His Financial Freedom",
+    "title_headline_number_inr": null,
+    "total_monthly_spending": null,
+    "video_id": "K0peEMnbsYw",
+    "video_url": "https://www.youtube.com/watch?v=K0peEMnbsYw"
   }
 ]
