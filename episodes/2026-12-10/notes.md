@@ -1,0 +1,13 @@
+# Fin Planning Pod Ep 25 — The 6,000 Rupee Salary to 13 Crore Plan
+
+**Listen:** https://muse.ai/podcasts/media/650408721490907/b701f53b-0e19-4b97-acca-4e857fd47610/ep-c5a9efb8-a8b7-4c72-8cd0-6a9ce7a6e161.mp3
+
+**Summary:** Anand, an information technology professional who founded his own web design and software firm in 2011, started on about six thousand rupees a month in 2001 and built a net worth stated between thirteen and fifteen crore rupees. He invests about three lakh rupees a month through index funds and exchange traded funds, and now refuses to redeem investments for big spends after twice restarting from zero.
+
+## ₹6,000 Salary to ₹13 Cr Net Worth | A Common Man Story — Net Worth Show with INDmoney
+
+**Link:** https://www.youtube.com/watch?v=XMbv6EyzoDk
+
+**Spreadsheet:** spreadsheets/V151_XMbv6EyzoDk_6-000-Salary-to-13-Cr-Net-Worth-A-Common-Man-Story.xlsx
+
+Anand grew up in a frugal lower middle class family, his father a bank officer, and moved from about six thousand rupees a month in 2001 to about twelve thousand five hundred rupees a month at an information technology company in Chennai before founding his own firm in 2011. He says his month today needs about one to two lakh rupees to run his home plus three lakh rupees of investments. Earlier commitments of about three lakh fifty thousand rupees a month, covering a home loan instalment, a car loan instalment and one lakh fifty thousand rupees of investment plans, taught him that buying a luxury car and homes early drains compounding. His three lakh rupees a month now goes mainly into index routes, roughly forty percent Indian equity split twenty percent large cap, ten percent mid cap and ten percent small cap, twenty percent Nasdaq and United States funds, five percent each in electric vehicle, defence and China exposure, plus gold, silver and debt funds. The portfolio holds about seven crore rupees of real estate in two homes, two crore seventy five lakh rupees of mutual funds, forty lakh rupees of equities, and one crore forty five lakh rupees of other assets including twenty five lakh rupees of international equities and one crore twenty lakh rupees of unit linked insurance plans. Twice he flattened his portfolio to zero, once for a home down payment and once by selling a pandemic crash portfolio that had grown from forty three lakh to sixty five lakh rupees, a portfolio that would be worth about one crore fifty six lakh rupees today. The lessons: never break compounding for a big spend, use a loan against securities instead of redeeming, buy the home after the portfolio, and let boring monthly investing do the work that clever trading could not.
