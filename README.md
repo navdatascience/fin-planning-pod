@@ -4,7 +4,7 @@ Structured extraction of India wealth-management / financial-planning YouTube vi
 `Financial_Planning_Extracted.xlsx` template format — **one individual spreadsheet per video**.
 
 ## Deliverable: individual spreadsheets
-**`spreadsheets/` — 227 individual .xlsx files**, one per video, named `V<nnn>_<video_id>_<title>.xlsx`.
+**`spreadsheets/` — 229 individual .xlsx files**, one per video, named `V<nnn>_<video_id>_<title>.xlsx`.
 Each file is a single "Financial Plan" sheet in the exact template layout:
 Pre-Tax Income → Post-Tax Monthly Calculation → Responsible Spending → Bonus Spending →
 Monthly Investment Allocation → Savings Spent → Current Portfolio Allocation,
@@ -16,7 +16,7 @@ Each file carries its own YouTube link at the top.
 - `data/extractions.json` — merged structured extraction data behind the spreadsheets
 - `transcripts/<video_id>.txt` — plain-text transcript used for each extraction
 
-## Coverage (2026-11-18 first full run; updated 2026-12-10)
+## Coverage (2026-11-18 first full run; updated 2026-12-22)
 | Source | Videos |
 |---|---|
 | PerspectiveByICM channel (@PerspectiveByICM/videos) | 23 |
@@ -25,9 +25,10 @@ Each file carries its own YouTube link at the top.
 | Side Quest (PLJxWDsYbHwPY) | 7 |
 | Interesting people (PLBM2AYYPgO_Tb-wz90suPEajJY55B65vG) | 48 |
 | Net Worth Show with INDmoney (PLkrXev16srPB3tlGBpIe7mRIIOZmJdyqK) | 114 |
-| **Total listed (unique)** | **227** |
+| Behind the Numbers by ClearTax channel (@behindthenumbersbycleartax/videos) | 2 |
+| **Total listed (unique)** | **229** |
 
-- Transcripts pulled and extracted: **223** (those 223 spreadsheets are fully filled from their transcripts; the 4 below are present as files with status noted)
+- Transcripts pulled and extracted: **225** (those 225 spreadsheets are fully filled from their transcripts; the 4 below are present as files with status noted)
 - Private / unavailable (in INDmoney playlist): 3 — `jxXvguJ0g1g`, `9Q7coudMYW0`, `StxzTy-PcdY`
 - Subtitles disabled: 1 — `2I92PFgzDgg` (Sandeep Tandon episode)
 
@@ -35,7 +36,7 @@ Amounts are INR, exactly as stated in each video's transcript. Blank = not state
 Ranges are recorded at the low end with the full range in the sheet's notes. Foreign-currency figures stay in the notes in their original currency.
 
 ## Weekly exercise
-Every week the six sources above are re-checked for new videos. Each new video gets its own new individual spreadsheet in `spreadsheets/` (next V-number), its transcript and extraction are added, and the update is pushed here with the new titles named in chat.
+Every week the seven sources above are re-checked for new videos. Each new video gets its own new individual spreadsheet in `spreadsheets/` (next V-number), its transcript and extraction are added, and the update is pushed here with the new titles named in chat.
 
 ## Daily podcast — Fin Planning Pod
 

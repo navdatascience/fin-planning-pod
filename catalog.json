@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17",
-  "total_listed": 227,
-  "extracted": 223,
+  "generated": "2026-12-22",
+  "total_listed": 229,
+  "extracted": 225,
   "videos": [
     {
       "no": 1,
@@ -2272,6 +2272,26 @@
       "status": "extracted",
       "transcript_file": "transcripts/5dtWgl9C_QI.txt",
       "spreadsheet": "spreadsheets/V227_5dtWgl9C_QI_The-Simple-Strategy-Behind-His-13-Crore-Net-Worth.xlsx"
+    },
+    {
+      "no": 228,
+      "video_id": "5R-xbbxZrec",
+      "title": "13.5 Years of Investing Lessons in 13.5 minutes",
+      "url": "https://www.youtube.com/watch?v=5R-xbbxZrec",
+      "source": "Behind the Numbers by ClearTax channel",
+      "status": "extracted",
+      "transcript_file": "transcripts/5R-xbbxZrec.txt",
+      "spreadsheet": "spreadsheets/V228_5R-xbbxZrec_13-5-Years-of-Investing-Lessons-in-13-5-minutes.xlsx"
+    },
+    {
+      "no": 229,
+      "video_id": "DIjZ5Do-KQg",
+      "title": "13 years of investing lessons in 13 minutes",
+      "url": "https://www.youtube.com/watch?v=DIjZ5Do-KQg",
+      "source": "Behind the Numbers by ClearTax channel",
+      "status": "extracted",
+      "transcript_file": "transcripts/DIjZ5Do-KQg.txt",
+      "spreadsheet": "spreadsheets/V229_DIjZ5Do-KQg_13-years-of-investing-lessons-in-13-minutes.xlsx"
     }
   ]
 }
