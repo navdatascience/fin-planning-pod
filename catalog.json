@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22",
-  "total_listed": 229,
-  "extracted": 225,
+  "generated": "2026-12-24",
+  "total_listed": 231,
+  "extracted": 227,
   "videos": [
     {
       "no": 1,
@@ -2292,6 +2292,26 @@
       "status": "extracted",
       "transcript_file": "transcripts/DIjZ5Do-KQg.txt",
       "spreadsheet": "spreadsheets/V229_DIjZ5Do-KQg_13-years-of-investing-lessons-in-13-minutes.xlsx"
+    },
+    {
+      "no": 230,
+      "video_id": "X2nSeOgwrHo",
+      "title": "My Biggest Financial Investment!",
+      "url": "https://www.youtube.com/watch?v=X2nSeOgwrHo",
+      "source": "Life Beyond Freedom",
+      "status": "extracted",
+      "transcript_file": "transcripts/X2nSeOgwrHo.txt",
+      "spreadsheet": "spreadsheets/V230_X2nSeOgwrHo_My-Biggest-Financial-Investment.xlsx"
+    },
+    {
+      "no": 231,
+      "video_id": "QW7ALXGbORw",
+      "title": "Why Early Retirement is a SCAM: Truth About Wealth in 2027| Net Worth Show ft.  @anshumanfinance",
+      "url": "https://www.youtube.com/watch?v=QW7ALXGbORw",
+      "source": "Net Worth Show with INDmoney",
+      "status": "extracted",
+      "transcript_file": "transcripts/QW7ALXGbORw.txt",
+      "spreadsheet": "spreadsheets/V231_QW7ALXGbORw_Why-Early-Retirement-is-a-SCAM-Truth-About-Wealth-in-2027-Net-Worth-Sh.xlsx"
     }
   ]
 }
