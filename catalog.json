@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24",
-  "total_listed": 231,
-  "extracted": 227,
+  "generated": "2026-12-31",
+  "total_listed": 235,
+  "extracted": 231,
   "videos": [
     {
       "no": 1,
@@ -2312,6 +2312,46 @@
       "status": "extracted",
       "transcript_file": "transcripts/QW7ALXGbORw.txt",
       "spreadsheet": "spreadsheets/V231_QW7ALXGbORw_Why-Early-Retirement-is-a-SCAM-Truth-About-Wealth-in-2027-Net-Worth-Sh.xlsx"
+    },
+    {
+      "no": 232,
+      "video_id": "xExxQWfFi6c",
+      "title": "How I ACTUALLY Spend My 98 LPA Salary in Hyderabad",
+      "url": "https://www.youtube.com/watch?v=xExxQWfFi6c",
+      "source": "PerspectiveByICM channel",
+      "status": "extracted",
+      "transcript_file": "transcripts/xExxQWfFi6c.txt",
+      "spreadsheet": "spreadsheets/V232_xExxQWfFi6c_How-I-ACTUALLY-Spend-My-98-LPA-Salary-in-Hyderabad.xlsx"
+    },
+    {
+      "no": 233,
+      "video_id": "S0abinFw5xU",
+      "title": "14 Years of Investing Lessons in Under 13 Minutes",
+      "url": "https://www.youtube.com/watch?v=S0abinFw5xU",
+      "source": "Behind the Numbers by ClearTax channel",
+      "status": "extracted",
+      "transcript_file": "transcripts/S0abinFw5xU.txt",
+      "spreadsheet": "spreadsheets/V233_S0abinFw5xU_14-Years-of-Investing-Lessons-in-Under-13-Minutes.xlsx"
+    },
+    {
+      "no": 234,
+      "video_id": "UiDTHEwQ_K0",
+      "title": "Opening a Cafe Was Never the Business Plan  | Side Quest 8",
+      "url": "https://www.youtube.com/watch?v=UiDTHEwQ_K0",
+      "source": "Side Quest",
+      "status": "extracted",
+      "transcript_file": "transcripts/UiDTHEwQ_K0.txt",
+      "spreadsheet": "spreadsheets/V234_UiDTHEwQ_K0_Opening-a-Cafe-Was-Never-the-Business-Plan-Side-Quest-8.xlsx"
+    },
+    {
+      "no": 235,
+      "video_id": "qbFzKJKE3Zc",
+      "title": "The Money Rule That Helped Him Escape the 9-to-5",
+      "url": "https://www.youtube.com/watch?v=qbFzKJKE3Zc",
+      "source": "Net Worth Show with INDmoney",
+      "status": "extracted",
+      "transcript_file": "transcripts/qbFzKJKE3Zc.txt",
+      "spreadsheet": "spreadsheets/V235_qbFzKJKE3Zc_The-Money-Rule-That-Helped-Him-Escape-the-9-to-5.xlsx"
     }
   ]
 }
